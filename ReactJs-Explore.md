@@ -1,1 +1,2 @@
-Welcome to the springboot-reactjs wiki!
+How to create component?
+- extends Component and implement render Method
