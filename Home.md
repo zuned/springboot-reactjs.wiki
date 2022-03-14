@@ -44,4 +44,4 @@
 * to set property Type we can import PropTypes class add write : `<<className>>.propTypes = { by : PropTypes.number }`
  
 ***
-*  use \`  if we want to print variable for eg:` console.log(\`my name is ${name} \`, name);`
+*  use \`  if we want to print variable for eg:`console.log(`\``my name is ${name} `\``, name);`
