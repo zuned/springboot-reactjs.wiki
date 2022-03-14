@@ -22,3 +22,11 @@
    }
 </pre>
 * React Maintain Virtual Dom -> So when state change it find the diff and update exactly that dom element
+
+***
+
+**Assume we want to add style inside the element ==> let see what challenges we faces**
+* style={font-size:50px} --> it fail because {} used in jsx to specify javaScript code. 
+  *   to fix above we need to conert it into object--> for that we use {{}} 
+  *   So now we can write style={{font-size:50px}} --> it will still fail because in jsx property has to be in camel case.
+  *   so finally we have to write this way : style={{fontSize:'50px'}}
