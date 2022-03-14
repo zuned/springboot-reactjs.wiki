@@ -31,3 +31,9 @@
   *   So now we can write style={{font-size:50px}} --> it will still fail because in jsx property has to be in camel case.
   *   so finally we have to write this way : style={{fontSize:'50px'}}
 
+[defination of var,let,const](https://www.geeksforgeeks.org/difference-between-var-let-and-const-keywords-in-javascript/) in javaScript
+* **let** is improved version of var which cannot be re-declared and scope of let is to block. Cannot be used before defining gives error
+* **const** is same as let but it is not allowed to updated. 
+* **var** can be of global scope or function scope. var can be re-delcared [behave as update]. we can use it before defining it but it will give value as undefined. 
+
+
