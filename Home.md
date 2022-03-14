@@ -38,3 +38,6 @@
 
 ***
 * this.props.<<name_of_property>>
+* to add default values we can user `<<className>>.defaultProps = {by:1}`
+* to set property Type we can import PropTypes class add write : **<<className>>.propTypes = { by : PropTypes.number }**
+ 
