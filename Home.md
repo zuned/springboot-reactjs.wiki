@@ -1,3 +1,5 @@
+
+***
 * html converted to JavaScript code called jsx using **Babel**
 * Every Component should start with **capital letter**
 * Every File/Module Can have only one default and multiple other component.
@@ -41,3 +43,5 @@
 * to add default values we can user `<<className>>.defaultProps = {by:1}`
 * to set property Type we can import PropTypes class add write : `<<className>>.propTypes = { by : PropTypes.number }`
  
+***
+*  use \`  if we want to print variable for eg:` console.log(\`my name is ${name} \`, name);`
