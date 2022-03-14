@@ -30,3 +30,4 @@
   *   to fix above we need to conert it into object--> for that we use {{}} 
   *   So now we can write style={{font-size:50px}} --> it will still fail because in jsx property has to be in camel case.
   *   so finally we have to write this way : style={{fontSize:'50px'}}
+
