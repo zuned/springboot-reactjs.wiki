@@ -37,4 +37,4 @@
 * **var** can be of global scope or function scope. var can be re-declared [behave as update]. we can use it before defining it but it will give value as undefined. 
 
 ***
-
+* this.props.<<name_of_property>>
