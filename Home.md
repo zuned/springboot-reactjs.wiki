@@ -21,4 +21,4 @@
      this.setState({counter: this.state.counter +1 })
    }
 </pre>
-
+* React Maintain Virtual Dom -> So when state change it find the diff and update exactly that dom element
